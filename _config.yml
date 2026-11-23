@@ -23,10 +23,11 @@ highlighter: none
 # destination: ../6x8.org/
 destination: _site/
 title: "6x8=42"
-email: "moko@6x8.org"
 description: "Les trucs du Moko."
-baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.6x8.org" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "" # the subpath of your site, e.g. /blog
+author: "Moko"
+email: "moko@6x8.org"
 permalink: /:year/:month/:title/
 paginate: 12
 paginate_path: "/page/page:num/"
@@ -57,7 +58,8 @@ plugins:
   - jekyll/mastodon_webfinger
   - jekyll-redirect-from
   - jekyll-minifier
-
+  - jekyll-activitypub-static
+  
 jekyll-minifier:
   exclude: 'styles.css'
 
