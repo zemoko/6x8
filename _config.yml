@@ -58,7 +58,7 @@ plugins:
   - jekyll/mastodon_webfinger
   - jekyll-redirect-from
   - jekyll-minifier
-  - jekyll-activitypub-static
+#  - jekyll-activitypub-static
   
 jekyll-minifier:
   exclude: 'styles.css'
